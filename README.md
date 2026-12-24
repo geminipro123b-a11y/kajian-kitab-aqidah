@@ -1,6 +1,6 @@
 # Kajian Kitab Aqidah
 
-Situs bacaan dua belas kitab aqidah: teks Arab, terjemahan Indonesia, makna kata, ringkasan, dan latihan. Terbuka untuk semua, tanpa login dan tanpa pengumpulan data.
+Situs bacaan tiga belas kitab aqidah: teks Arab, terjemahan Indonesia, makna kata, ringkasan, dan latihan. Terbuka untuk semua, tanpa login dan tanpa pengumpulan data.
 
 - `index.html`, `assets/`: tampilan situs
 - `data/`: isi kitab (satu berkas per kitab)
